@@ -8,4 +8,8 @@ public class HelloController {
     public String hello() {
         return "Hello Akash!!";
     }
+    @GetMapping("/name")
+    public String name(){
+        return "Akash";
+    }
 }
