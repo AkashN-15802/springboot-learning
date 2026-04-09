@@ -18,4 +18,8 @@ public class HelloController {
     public String user(@RequestBody String name){
         return "User Created:"+name;
     }
+    @GetMapping("/age")
+    public String age(){
+        return "23";
+    }
 }
